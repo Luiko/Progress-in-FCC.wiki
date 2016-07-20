@@ -16,7 +16,11 @@
 ![RomanNumeralConverter](https://github.com/Luiko/Progress-in-FCC/blob/master/codeImages/Intermediate/RomanNumeralConverter.PNG)
 
 ## Wherefore art thou
-ERROR FOUND
+* Make a function that looks through an array of objects (first argument) and returns an array of all objects that have matching property and value pairs (second argument). 
+* Each property and value pair of the source object has to be present in the object from the collection if it is to be included in the returned array.
+* For example, if the first argument is `[{ first: "Romeo", last: "Montague" }, { first: "Mercutio", last: null }, { first: "Tybalt", last: "Capulet" }]`, and the second argument is `{ last: "Capulet" }`, then you must return the third object from the array (the first argument), because it contains the property and its value, that was passed on as the second argument.
+
+![Wherefore_art_thou](https://github.com/Luiko/Progress-in-FCC/blob/master/codeImages/Intermediate/Wherefore_art_thou.PNG)
 
 ## Search and Replace
 * Perform a search and replace on the sentence using the arguments provided and return the new sentence.
@@ -39,7 +43,7 @@ ERROR FOUND
 * The DNA strand is missing the pairing element. Take each character, get its pair, and return the results as a 2d array.
 * Base pairs are a pair of AT and CG. Match the missing element to the provided character.
 * Return the provided character as the first element in each array.
-* For example, for the input GCG, return [["G", "C"], ["C","G"],["G", "C"]]
+* For example, for the input GCG, `return [["G", "C"], ["C","G"],["G", "C"]]`
 * The character and its pair are paired up in an array, and all the arrays are grouped into one encapsulating array.
 
 ![DNA_Pairing](https://github.com/Luiko/Progress-in-FCC/blob/master/codeImages/Intermediate/DNA%20Pairing.PNG)
@@ -78,7 +82,7 @@ ERROR FOUND
 ## Sum All Odd Fibonacci Numbers
 * Given a positive integer num, return the sum of all odd Fibonacci numbers that are less than or equal to num.
 * The first two numbers in the Fibonacci sequence are 1 and 1. Every additional number in the sequence is the sum of the two previous numbers. The first six numbers of the Fibonacci sequence are 1, 1, 2, 3, 5 and 8.
-* For example, sumFibs(10) should return 10 because all odd Fibonacci numbers less than 10 are 1, 1, 3, and 5.
+* For example, `sumFibs(10)` should `return 10` because all odd Fibonacci numbers less than 10 are 1, 1, 3, and 5.
 
 ![SumAllOddFibonacciNumbers](https://github.com/Luiko/Progress-in-FCC/blob/master/codeImages/Intermediate/SumAllOddFibonacciNumbers.PNG)
 
@@ -130,6 +134,8 @@ ERROR FOUND
 
 ## Arguments Optional
 * Create a function that sums two arguments together. If only one argument is provided, then return a function that expects one argument and returns the sum.
-* For example, addTogether(2, 3) should return 5, and addTogether(2) should return a function.
-* Calling this returned function with a single argument will then return the sum: var sumTwoAnd = addTogether(2);  sumTwoAnd(3) returns 5.
+* For example, `addTogether(2, 3)` should `return 5`, and `addTogether(2)` should `return `a `function`.
+* Calling this returned function with a single argument will then return the sum: `var sumTwoAnd = addTogether(2);  sumTwoAnd(3) returns 5`.
 * If either argument isn't a valid number, return undefined.
+
+![Arguments_Optional](https://github.com/Luiko/Progress-in-FCC/blob/master/codeImages/Intermediate/Arguments_Optional.PNG)
